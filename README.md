@@ -1,14 +1,14 @@
-# Research Paper Triage
+# PaperScout: Multi-Agent Research Assistant
 
 Give it a research topic in plain English. It searches recent arXiv papers, ranks
 them by relevance to your topic, and writes a short brief for the top five. Built
 with the Google Agent Development Kit (ADK) and the Gemini API.
 
-Made for the Kaggle 5-Day AI Agents (Vibe Coding) capstone.
+Capstone project of the Kaggle 5-Day AI Agents course, 2026.
 
 ## How it maps to the course concepts
 
-Every concept is a real file you can open and run, not a bolt on.
+Each concept has its own file.
 
 - Multi-agent system. `pipeline.py` runs a `SequentialAgent` (Searcher, then
   Summarizer) and passes candidates between them through shared session state.
@@ -34,12 +34,14 @@ main.py              CLI entry point
 
 ## Setup
 
-Runs on Python 3.13 (google-adk supports 3.9 through 3.13). A virtualenv is already
-at `.venv`.
+Runs on Python 3.13.
 
 ```bash
+git clone https://github.com/husein-loubani/research-paper-triage.git
+cd research-paper-triage
+python3 -m venv .venv
 source .venv/bin/activate            # macOS/Linux
-pip install -r requirements.txt      # already installed if you followed along
+pip install -r requirements.txt
 cp .env.example .env                 # then edit .env and paste your key
 ```
 
